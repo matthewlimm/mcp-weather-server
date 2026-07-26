@@ -82,6 +82,7 @@ async def get_alerts(state: str) -> str:
     Returns:
         A formatted string containing all active alerts for the state
     """
+    state = state.strip().upper()
     # Build the URL for the NWS alerts API endpoint
     # This gets all active alerts for a specific state
     url = f"{NWS_API_BASE}/alerts/active/area/{state}"
